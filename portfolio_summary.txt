@@ -1,0 +1,3 @@
+AAPL: 3 x 180 = 540
+TSLA: 2 x 250 = 500
+Total Investment: $1040
